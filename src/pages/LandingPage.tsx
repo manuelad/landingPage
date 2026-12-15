@@ -6,8 +6,6 @@ import { Hero } from '@/sections/Hero'
 import { LogoCloud } from '@/sections/LogoCloud'
 import { Metrics } from '@/sections/Metrics'
 import { Nav } from '@/sections/Nav'
-import { Pricing } from '@/sections/Pricing'
-import { Showcase } from '@/sections/Showcase'
 import { Steps } from '@/sections/Steps'
 import { Testimonials } from '@/sections/Testimonials'
 
@@ -22,10 +20,8 @@ export function LandingPage() {
         <LogoCloud />
         <Features />
         <Steps />
-        <Showcase />
         <Metrics />
         <Testimonials />
-        <Pricing />
         <Faq />
         <Cta />
       </main>

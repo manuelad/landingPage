@@ -1,64 +1,66 @@
 // Todos los textos viven aquí, para poder cambiar el tema de la página sin
 // tocar el diseño. Las secciones leen de este archivo; quita una sección
 // borrándola de src/pages/LandingPage.tsx.
+//
+// El sitio es una landing page B2B de alta conversión: el tráfico llega desde
+// redes sociales, ve un Mini-VSL, responde preguntas de calificación y agenda
+// una llamada en Calendly.
 
 export const brand = {
   name: 'Tu Empresa',
-  tagline: 'El espacio tranquilo para equipos que entregan',
+  tagline: 'Landing pages B2B que convierten tráfico social en llamadas',
 }
 
 export const nav = {
   links: [
-    { label: 'Producto', href: '#features' },
+    { label: 'Qué incluye', href: '#features' },
     { label: 'Cómo funciona', href: '#how' },
-    { label: 'Clientes', href: '#customers' },
-    { label: 'Precios', href: '#pricing' },
+    { label: 'Resultados', href: '#customers' },
+    { label: 'Preguntas', href: '#faq' },
   ],
-  book: { label: 'Reservar llamada', href: '/book' },
-  signIn: { label: 'Iniciar sesión', href: '/signin' },
-  cta: { label: 'Empezar', href: '/signup' },
+  book: { label: 'Agendar llamada', href: '/book' },
 }
 
 export const hero = {
-  badge: 'Ahora en beta pública',
-  title: ['Planifica y entrega', 'desde un lugar tranquilo'],
-  highlight: 'tranquilo',
+  badge: 'Landing pages B2B de alta conversión',
+  title: ['Tu tráfico de redes', 'se convierte en llamadas'],
+  highlight: 'llamadas',
   description:
-    'Hoja de ruta, trabajo y conversaciones en el mismo sitio. Menos pestañas, menos reuniones y un equipo que siempre sabe qué importa esta semana.',
-  primary: { label: 'Empieza gratis', href: '/signup' },
-  secondary: { label: 'Ver cómo funciona', href: '#how' },
-  footnote: 'Gratis hasta 10 personas. Sin tarjeta.',
+    'Tú entregas la estructura, los copys, el diseño y los vídeos. Yo hago la ejecución técnica: una landing rápida, perfecta en móvil, con un Mini-VSL fluido y tu agenda de Calendly con preguntas de calificación.',
+  primary: { label: 'Ver el vídeo y agendar', href: '/book' },
+  secondary: { label: 'Ver qué incluye', href: '#features' },
+  footnote: 'Mini-VSL de 90 segundos. Tres preguntas de calificación. Llamada de 15 minutos.',
 }
 
 export const logos = ['Northwind', 'Vertex', 'Lumen', 'Halcyon', 'Fathom', 'Orbital', 'Meridian', 'Quill']
 
 export const features = {
-  eyebrow: 'Todo en un solo lugar',
-  title: 'Hecho para cómo trabajan los equipos de hoy',
-  description: 'Cada pieza es simple por sí sola. Juntas sustituyen a un montón de herramientas.',
+  eyebrow: 'Qué incluye',
+  title: 'Todo listo para convertir tráfico social en llamadas',
+  description: 'Cada pieza está pensada para una sola cosa: que el visitante vea tu Mini-VSL y agende sin fricción.',
   items: [
     {
-      key: 'collab',
-      title: 'Trabaja en equipo en tiempo real',
-      description: 'Presencia, cursores y comentarios en cada documento y tablero.',
+      key: 'vsl',
+      title: 'Mini-VSL que se ve fluido',
+      description: 'Se carga solo cuando hace falta y usa los controles nativos del móvil. Sin cortes ni esperas.',
       span: 2,
     },
     {
-      key: 'automation',
-      title: 'Automatiza lo repetitivo',
-      description: 'Asigna, reparte y avisa con reglas escritas en lenguaje normal.',
+      key: 'mobile',
+      title: 'Diseño 100% móvil',
+      description: 'Textos cortos, botones grandes y la llamada a la acción siempre a un toque.',
       span: 1,
     },
     {
-      key: 'analytics',
-      title: 'Mira el avance de un vistazo',
-      description: 'Paneles en vivo que se actualizan mientras avanza el trabajo.',
+      key: 'calendar',
+      title: 'Agenda con Calendly',
+      description: 'El calendario se abre dentro de la página, sin pestañas nuevas ni distracciones.',
       span: 1,
     },
     {
-      key: 'integrations',
-      title: 'Conecta con tus herramientas',
-      description: 'GitHub, Slack, Figma, Linear y 60 más, listos en un clic.',
+      key: 'form',
+      title: 'Preguntas de calificación',
+      description: 'Tres respuestas viajan con la reserva a Calendly, así llegas a la llamada con contexto.',
       span: 2,
     },
   ],
@@ -66,228 +68,126 @@ export const features = {
 
 export const steps = {
   eyebrow: 'Cómo funciona',
-  title: 'En marcha antes de comer',
+  title: 'Del clic en redes a la llamada agendada',
   items: [
     {
-      title: 'Importa lo que ya tienes',
-      description: 'Trae proyectos de Jira, Notion o una hoja de cálculo. Guardamos el historial.',
+      title: 'Entra desde redes sociales',
+      description: 'Abre una página ligera que carga en segundos, también con datos móviles.',
     },
     {
-      title: 'Da forma a la semana',
-      description: 'Convierte objetivos en un plan corto y visible que todos ven y asumen.',
+      title: 'Mira el Mini-VSL',
+      description: 'En 90 segundos entiende qué ofreces, para quién es y qué pasa después.',
     },
     {
-      title: 'Entrega y aprende',
-      description: 'Las novedades se escriben solas a partir del trabajo. Revisa, ajusta y repite.',
+      title: 'Responde y agenda',
+      description: 'Contesta tres preguntas de calificación y elige la hora en Calendly.',
     },
   ],
 }
 
-export const showcase = {
-  eyebrow: 'Un espacio, muchas vistas',
-  title: 'El mismo trabajo, a tu manera',
-  tabs: [
-    {
-      key: 'inbox',
-      title: 'Bandeja de entrada',
-      description: 'Un solo flujo con lo que te necesita, ordenado por importancia.',
-    },
-    {
-      key: 'board',
-      title: 'Tablero',
-      description: 'Arrastra el trabajo por etapas. Los límites y responsables siguen a la vista.',
-    },
-    {
-      key: 'report',
-      title: 'Informes',
-      description: 'Velocidad, tiempo de ciclo y riesgo sin montar una hoja de cálculo.',
-    },
-  ],
-}
-
-export const metrics = [
-  { value: 12000, suffix: '+', label: 'Equipos en la plataforma' },
-  { value: 4.9, decimals: 1, label: 'Valoración media' },
-  { value: 38, suffix: '%', label: 'Menos reuniones de estado' },
-  { value: 99.99, decimals: 2, suffix: '%', label: 'Disponibilidad últimos 12 meses' },
+export const metrics: { value: number; label: string; suffix?: string; decimals?: number }[] = [
+  { value: 100, suffix: '%', label: 'Optimizada para móvil' },
+  { value: 90, suffix: ' s', label: 'Duración del Mini-VSL' },
+  { value: 3, label: 'Preguntas de calificación' },
+  { value: 15, suffix: ' min', label: 'Llamada de diagnóstico' },
 ]
 
 export const testimonials = {
-  eyebrow: 'Clientes',
-  title: 'Los equipos que cambian rara vez vuelven atrás',
+  eyebrow: 'Resultados',
+  title: 'Empresas B2B que cambiaron clics por llamadas',
   items: [
     {
       quote:
-        'Sustituimos cuatro herramientas en una semana. Lo raro fue el silencio que quedó después. La gente por fin sabe en qué trabajar.',
-      name: 'Maya Chen',
-      role: 'Responsable de Operaciones, Northwind',
+        'Antes perdíamos a la gente entre el anuncio y el formulario. Con el Mini-VSL y las preguntas, cada llamada empieza con el prospecto ya informado.',
+      name: 'Marta Segura',
+      role: 'Directora Comercial, Northwind',
       hue: 250,
     },
     {
-      quote: 'Solo las automatizaciones ahorran a mi equipo un día entero cada semana. Se configuran una vez y te olvidas de ellas.',
+      quote: 'La página carga al instante en el móvil. Eso se nota: la gente ve el vídeo entero y agenda sin escribirnos antes.',
       name: 'Daniel Okafor',
-      role: 'Responsable de Ingeniería, Vertex',
+      role: 'Fundador, Vertex',
       hue: 170,
     },
     {
-      quote: 'Lo abro, veo la semana, lo cierro. Esa es toda la revisión. Es la primera herramienta de planificación que no me molesta.',
-      name: 'Sofia Marin',
-      role: 'Responsable de Producto, Lumen',
+      quote: 'Las preguntas de Calendly nos ahorran media hora por llamada. Solo hablamos con empresas que encajan.',
+      name: 'Sofía Marín',
+      role: 'Responsable de Marketing, Lumen',
       hue: 20,
     },
     {
-      quote: 'Los informes me costaban medio viernes. Ahora dirección lee una página en vivo y hace mejores preguntas.',
+      quote: 'Teníamos todo el contenido, pero tardábamos semanas en publicarlo. Con la ejecución técnica estuvo listo en días.',
       name: 'Jonas Weber',
-      role: 'Director de Entrega, Halcyon',
+      role: 'CEO, Halcyon',
       hue: 300,
     },
     {
-      quote: 'Formar a alguien nuevo pasó de dos semanas de contexto a dos días. Todo lo que necesita ya está en el espacio de trabajo.',
+      quote: 'El vídeo se reproduce fluido incluso con mala cobertura. Ya no recibimos mensajes preguntando cómo funciona.',
       name: 'Priya Natarajan',
-      role: 'Vicepresidenta de Ingeniería, Fathom',
+      role: 'Directora de Ventas, Fathom',
       hue: 120,
     },
     {
-      quote: 'Rápido, centrado y muy bien diseñado. No estorba, y es el mayor halago que puedo dar a un programa.',
+      quote: 'Es la primera landing que mis comerciales quieren compartir por WhatsApp.',
       name: 'Lucas Ferreira',
-      role: 'Fundador, Orbital',
+      role: 'Socio, Orbital',
       hue: 40,
     },
   ],
 }
 
-export const pricing = {
-  eyebrow: 'Precios',
-  title: 'Precios simples que crecen contigo',
-  description: 'Empieza gratis. Cambia de plan cuando crezca el equipo.',
-  yearlyNote: 'Dos meses gratis',
-  tiers: [
-    {
-      name: 'Inicial',
-      monthly: 0,
-      yearly: 0,
-      description: 'Para equipos pequeños que se organizan.',
-      cta: 'Empieza gratis',
-      features: ['Hasta 10 personas', 'Proyectos ilimitados', 'Tableros y documentos', 'Soporte de la comunidad'],
-    },
-    {
-      name: 'Equipo',
-      monthly: 12,
-      yearly: 10,
-      description: 'Para equipos que necesitan automatizar e informar.',
-      cta: 'Prueba 14 días gratis',
-      popular: true,
-      features: [
-        'Todo lo de Inicial',
-        'Automatizaciones y reglas',
-        'Informes y objetivos en vivo',
-        'Invitados y acceso para clientes',
-        'Soporte prioritario',
-      ],
-    },
-    {
-      name: 'Empresa',
-      monthly: 24,
-      yearly: 20,
-      description: 'Para organizaciones con necesidades de seguridad.',
-      cta: 'Habla con ventas',
-      features: [
-        'Todo lo de Equipo',
-        'SSO y SCIM',
-        'Registro de auditoría y residencia de datos',
-        'Roles personalizados',
-        'Gestor de éxito dedicado',
-      ],
-    },
-  ],
-}
-
 export const faq = {
-  title: 'Preguntas, respondidas',
+  title: 'Preguntas frecuentes',
   items: [
     {
-      q: '¿Puedo importar datos de las herramientas que ya uso?',
-      a: 'Sí. Los importadores de un clic cubren Jira, Asana, Trello, Notion y Linear, y la importación de CSV cubre el resto. Los comentarios, los adjuntos y el historial vienen con el trabajo.',
+      q: '¿Qué necesito entregar para empezar?',
+      a: 'La estructura, los copys, el diseño visual y los vídeos. Si falta algo, te digo justo qué necesito antes de montar la página.',
     },
     {
-      q: '¿Hay un plan gratis?',
-      a: 'El plan Inicial es gratis hasta 10 personas y con proyectos ilimitados. No es una prueba y no caduca.',
+      q: '¿Cuánto tarda la ejecución?',
+      a: 'Cuando el material está listo, la landing se publica en pocos días. Primero revisas una versión de prueba y luego sale a producción.',
     },
     {
-      q: '¿Cómo funciona el cobro de los invitados?',
-      a: 'Los invitados y clientes son gratis en los planes Equipo y Empresa. Solo pagas por las personas que pueden editar.',
+      q: '¿Cómo funciona el Mini-VSL en móvil?',
+      a: 'Se abre con un toque y usa los controles del propio teléfono. El vídeo solo se descarga cuando la persona pulsa reproducir, así la página carga rápido.',
     },
     {
-      q: '¿Dónde se guardan mis datos?',
-      a: 'En la región que elijas al registrarte, cifrados en reposo y en tránsito. Los planes Empresa pueden fijar los datos en la UE o en EE. UU.',
+      q: '¿Cómo se conectan las preguntas con Calendly?',
+      a: 'La página usa la API de Calendly. Las horas libres y la reserva van por la API, y las tres respuestas se guardan como preguntas y respuestas de la reserva en Calendly.',
     },
     {
-      q: '¿Puedo cancelar cuando quiera?',
-      a: 'Sí. Baja de plan o cancela desde la configuración de facturación y tu espacio de trabajo sigue siendo legible para siempre.',
+      q: '¿Dónde pongo mi enlace de Calendly y mi vídeo?',
+      a: 'Todo vive en un archivo de configuración. Puedes cambiar el vídeo, los textos, las preguntas y el enlace sin tocar el diseño.',
     },
     {
-      q: '¿Hay descuentos para startups u ONG?',
-      a: 'Sí. Las startups que cumplen los requisitos tienen el plan Equipo gratis durante un año, y las ONG el 50% en todos los planes.',
+      q: '¿Puedo cambiar textos o vídeos después de publicar?',
+      a: 'Sí. Los cambios se hacen en ese mismo archivo y la página se actualiza en minutos.',
     },
   ],
 }
 
 export const cta = {
-  title: 'Dale a tu equipo una semana más tranquila',
-  description: 'Únete a miles de equipos que planifican y entregan desde un solo lugar.',
-  placeholder: 'tu@empresa.com',
-  button: 'Solicita acceso',
-  success: 'Demo completada. No se guardó ninguna suscripción.',
+  title: '¿Listo para que tu tráfico social agende llamadas?',
+  description: 'Mira el Mini-VSL, responde las tres preguntas y elige la hora de tu llamada.',
+  button: 'Agendar llamada',
+  href: '/book',
 }
 
-export const auth = {
-  backToSite: 'Volver al sitio',
-  divider: 'o',
-  sending: 'Un momento…',
-  forgot: '¿Olvidaste la contraseña?',
-  demoNotice: 'Página de demo. No se crea ninguna cuenta ni se envían datos.',
-  demoTitle: 'Revisa tu correo',
-  demoBody: 'Esto es una demo, así que no se envió ningún correo. Conecta un proveedor de autenticación para usar estas páginas de verdad.',
-  socialNotice: (provider: string) => `El acceso con ${provider} no está conectado en esta demo.`,
-  fields: { name: 'Nombre completo', email: 'Correo de trabajo', password: 'Contraseña' },
-  placeholders: { name: 'Ada Lovelace', email: 'tu@empresa.com', password: 'Mínimo 8 caracteres' },
-  signIn: {
-    title: 'Bienvenido de nuevo',
-    description: 'Inicia sesión y sigue donde lo dejó tu equipo.',
-    submit: 'Iniciar sesión',
-    switchPrompt: '¿Es tu primera vez?',
-    switchLabel: 'Crea una cuenta',
-    switchHref: '/signup',
-  },
-  signUp: {
-    title: 'Crea tu cuenta',
-    description: 'Gratis hasta 10 personas. Sin tarjeta.',
-    submit: 'Crear cuenta',
-    switchPrompt: '¿Ya tienes una cuenta?',
-    switchLabel: 'Inicia sesión',
-    switchHref: '/signin',
-  },
-  aside: {
-    badge: 'Ahora en beta pública',
-    title: 'Una semana más tranquila empieza en un solo espacio',
-    description: 'Hoja de ruta, trabajo y conversaciones en el mismo sitio. Menos pestañas, menos reuniones y un equipo que sabe qué importa.',
-    points: ['Gratis hasta 10 personas', 'Importa desde Jira, Notion y Linear', 'Sin tarjeta para empezar'],
-  },
-}
-
-// La página de reserva: un vídeo corto, tres preguntas y el calendario de
+// La página de reserva: un Mini-VSL, tres preguntas y el calendario de
 // Calendly incrustado. Cambia book.video.src y book.calendar.url para
 // publicarla.
 export const book = {
   backToSite: 'Volver al sitio',
-  badge: 'Llamada de 15 minutos',
-  title: 'Mira el espacio de trabajo en 90 segundos',
+  badge: 'Mini-VSL + llamada de 15 minutos',
+  title: 'Mira cómo funciona en 90 segundos',
   description: 'Mira el vídeo corto, responde tres preguntas y elige la hora que te venga bien.',
   video: {
     src: 'https://mdn.github.io/shared-assets/videos/flower.mp4',
     duration: '1:30',
     note: 'Vídeo de ejemplo. Cámbialo por tu Mini-VSL.',
-    playLabel: 'Reproducir el vídeo',
+    playLabel: 'Reproducir el Mini-VSL',
+    loading: 'Cargando el vídeo…',
+    error: 'El vídeo no se pudo reproducir. Revisa tu conexión e inténtalo de nuevo.',
   },
   qualifier: {
     eyebrow: 'Paso 1 de 2',
@@ -297,19 +197,19 @@ export const book = {
     hint: 'Responde las tres para abrir el calendario.',
     questions: [
       {
-        id: 'team',
+        id: 'size',
         label: '¿Cómo de grande es tu equipo?',
         options: ['1–10 personas', '11–50 personas', '51–200 personas', 'Más de 200'],
       },
       {
-        id: 'goal',
-        label: '¿Qué quieres arreglar primero?',
-        options: ['Planificar la semana', 'Automatizar lo repetitivo', 'Informar a dirección'],
+        id: 'need',
+        label: '¿Qué necesitas ahora mismo?',
+        options: ['Una landing B2B nueva', 'Mejorar la que ya tengo', 'Mini-VSL + agenda'],
       },
       {
         id: 'when',
-        label: '¿Cuándo quieres empezar?',
-        options: ['Esta semana', 'Este mes', 'Solo mirando'],
+        label: '¿Cuándo quieres publicarla?',
+        options: ['En 2 semanas', 'Este mes', 'Más adelante'],
       },
     ],
   },
@@ -317,21 +217,54 @@ export const book = {
     eyebrow: 'Paso 2 de 2',
     title: 'Elige una hora',
     description: '15 minutos por videollamada. Sin diapositivas ni presión.',
-    loading: 'Cargando el calendario…',
-    error: 'El calendario no se pudo cargar. Ábrelo en otra pestaña.',
-    loadingHint: 'Suele tardar un segundo en el móvil.',
     emptyTitle: 'El calendario se abre aquí',
     emptyBody: 'Responde las tres preguntas y las horas aparecerán en este sitio.',
-    // Pon aquí tu enlace de Calendly. Las respuestas rellenan a1, a2 y a3,
-    // las preguntas personalizadas de tu tipo de evento.
+    // 'api' reserva por la API REST de Calendly (necesita CALENDLY_TOKEN en
+    // el Worker). 'iframe' muestra el calendario incrustado de Calendly.
+    // El visitante puede cambiar entre las dos opciones con las pestañas.
+    mode: 'api' as 'api' | 'iframe',
+    tabsLabel: 'Forma de reservar',
+    tabs: {
+      api: 'Reserva con API',
+      iframe: 'Calendario Calendly',
+    },
+    loading: 'Cargando el calendario…',
+    error: 'El calendario no se pudo cargar.',
+    useEmbedded: 'Ver el calendario aquí',
+    loadingSlots: 'Buscando horas disponibles…',
+    loadError: 'No pudimos cargar las horas disponibles.',
+    retry: 'Reintentar',
+    noSlots: 'No hay horas libres en los próximos días. Prueba de nuevo más tarde.',
+    pickDate: 'Elige un día',
+    pickTime: 'Elige una hora',
+    hourSingular: 'hora',
+    hourPlural: 'horas',
+    formTitle: 'Tus datos',
+    nameLabel: 'Nombre y apellidos',
+    namePlaceholder: 'Ana García',
+    emailLabel: 'Correo de trabajo',
+    emailPlaceholder: 'ana@empresa.com',
+    submit: 'Confirmar llamada',
+    submitting: 'Confirmando…',
+    invalidName: 'Escribe tu nombre.',
+    invalidEmail: 'Escribe un correo válido.',
+    pickTimeFirst: 'Elige una hora primero.',
+    bookingError: 'No pudimos confirmar la llamada. Prueba con otra hora.',
+    successTitle: 'Llamada agendada',
+    successBody: 'Te enviamos la confirmación por correo con el enlace de la videollamada.',
+    reschedule: 'Reagendar',
+    cancel: 'Cancelar cita',
+    // Enlace público de tu página de Calendly. Se usa como respaldo si la API
+    // falla. La reserva normal va por la API de Calendly.
     url: 'https://calendly.com/your-company/intro-call',
+    openInNewTab: 'Abrir Calendly en otra pestaña',
   },
   next: {
     title: 'Qué pasa en la llamada',
     items: [
-      { title: 'Vemos tu semana', body: 'Nos enseñas cómo se mueve el trabajo hoy, en dos minutos.' },
-      { title: 'Dibujamos un flujo', body: 'Lo montamos en el espacio de trabajo mientras hablamos.' },
-      { title: 'Te vas con un plan', body: 'Una lista corta de pasos, compres o no.' },
+      { title: 'Revisamos tu oferta', body: 'Vemos a quién vendes y qué quieres que haga el visitante.' },
+      { title: 'Dibujamos el embudo', body: 'Del clic en redes al Mini-VSL y a la agenda, paso a paso.' },
+      { title: 'Te vas con un plan', body: 'Una lista corta de pasos y plazos, trabajemos juntos o no.' },
     ],
   },
 }
@@ -346,12 +279,12 @@ export const errorScreen = {
 }
 
 export const footer = {
-  blurb: 'Un espacio tranquilo para equipos que entregan.',
+  blurb: 'Landing pages B2B que convierten tráfico social en llamadas calificadas.',
   columns: [
-    { title: 'Producto', links: ['Funciones', 'Integraciones', 'Novedades', 'Precios', 'Seguridad'] },
-    { title: 'Empresa', links: ['Sobre nosotros', 'Empleo', 'Blog', 'Prensa', 'Contacto'] },
-    { title: 'Recursos', links: ['Documentación', 'Guías', 'Plantillas', 'Comunidad', 'Estado'] },
-    { title: 'Legal', links: ['Privacidad', 'Términos', 'Cookies', 'Licencias'] },
+    { title: 'Servicio', links: ['Mini-VSL', 'Agenda con Calendly', 'Diseño móvil', 'Cómo funciona'] },
+    { title: 'Empresa', links: ['Sobre mí', 'Proyectos', 'Contacto', 'Prensa'] },
+    { title: 'Recursos', links: ['Guía de lanzamiento', 'Plantillas', 'Preguntas frecuentes', 'Estado'] },
+    { title: 'Legal', links: ['Privacidad', 'Términos', 'Cookies', 'Aviso legal'] },
   ],
   legal: `© ${new Date().getFullYear()} Tu Empresa, S.L.`,
 }

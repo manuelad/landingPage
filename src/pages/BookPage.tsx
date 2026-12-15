@@ -4,31 +4,21 @@ import { Link } from 'react-router'
 
 import { Aurora } from '@/components/Aurora'
 import { Button } from '@/components/Button'
+import { CalendlyBooking } from '@/components/CalendlyBooking'
 import { CalendlyEmbed } from '@/components/CalendlyEmbed'
 import { Logo } from '@/components/Logo'
 import { VideoPlayer } from '@/components/VideoPlayer'
 import { book, brand } from '@/content'
+import { buildCalendlyUrl } from '@/lib/calendly'
 import { cx } from '@/lib/cx'
-
-// Answers map to a1, a2 and a3, the custom questions on the Calendly event
-// type, so the host sees them on the booking.
-function buildCalendlyUrl(answers: Record<string, string>) {
-  const url = new URL(book.calendar.url)
-  book.qualifier.questions.forEach((question, index) => {
-    const answer = answers[question.id]
-    if (answer) url.searchParams.set(`a${index + 1}`, answer)
-  })
-  url.searchParams.set('hide_gdpr_banner', '1')
-  url.searchParams.set('primary_color', 'ff7a45')
-  return url.toString()
-}
 
 export function BookPage() {
   const [answers, setAnswers] = useState<Record<string, string>>({})
+  const [mode, setMode] = useState<'api' | 'iframe'>(book.calendar.mode)
   const complete = book.qualifier.questions.every((question) => answers[question.id])
   const answered = Object.keys(answers).length
   const total = book.qualifier.questions.length
-  const calendlyUrl = useMemo(() => buildCalendlyUrl(answers), [answers])
+  const frameUrl = useMemo(() => buildCalendlyUrl(answers), [answers])
 
   useEffect(() => {
     document.title = `${book.calendar.title} · ${brand.name}`
@@ -129,12 +119,43 @@ export function BookPage() {
 
           <div className="mt-5">
             {complete ? (
-              <CalendlyEmbed
-                key={calendlyUrl}
-                url={calendlyUrl}
-                loading={book.calendar.loading}
-                error={book.calendar.error}
-              />
+              <>
+                <div
+                  role="tablist"
+                  aria-label={book.calendar.tabsLabel}
+                  className="mb-4 grid grid-cols-2 gap-1 rounded-control bg-white/[0.04] p-1"
+                >
+                  {(['api', 'iframe'] as const).map((option) => {
+                    const active = mode === option
+                    return (
+                      <button
+                        key={option}
+                        type="button"
+                        role="tab"
+                        aria-selected={active}
+                        onClick={() => setMode(option)}
+                        className={cx(
+                          'h-10 rounded-[10px] text-[13px] transition-colors',
+                          active ? 'bg-fg font-medium text-bg' : 'text-muted hover:text-fg',
+                        )}
+                      >
+                        {book.calendar.tabs[option]}
+                      </button>
+                    )
+                  })}
+                </div>
+                {mode === 'iframe' ? (
+                  <CalendlyEmbed
+                    key={frameUrl}
+                    url={frameUrl}
+                    loading={book.calendar.loading}
+                    error={book.calendar.error}
+                    openLabel={book.calendar.openInNewTab}
+                  />
+                ) : (
+                  <CalendlyBooking answers={answers} onUseFrame={() => setMode('iframe')} />
+                )}
+              </>
             ) : (
               <div className="depth relative grid min-h-40 place-items-center rounded-card bg-white/[0.03] px-6 py-8 text-center">
                 <div>

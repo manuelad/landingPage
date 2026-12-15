@@ -1,0 +1,7 @@
+# Copia este archivo a .dev.vars para desarrollo local.
+# Consigue un token personal en https://calendly.com/app/developer?tab=personal_access_tokens
+# El token necesita los permisos: event_types:read, availability:read y scheduled_events:write.
+CALENDLY_TOKEN=tu_token_personal_de_calendly
+# Opcional: URI o UUID de tu tipo de evento en Calendly. Si falta, se usa el
+# primer tipo de evento activo de tu cuenta.
+CALENDLY_EVENT_TYPE_URI=https://api.calendly.com/event_types/XXXXXXXX

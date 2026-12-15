@@ -22,7 +22,7 @@ export function LogoCloud() {
     <section className="py-12">
       <Container>
         <Reveal>
-          <p className="text-center text-[13px] text-faint">Equipos de producto que ya confían en nosotros</p>
+          <p className="text-center text-[13px] text-faint">Empresas B2B que ya usan este sistema</p>
         </Reveal>
         <div className="section-mask relative mt-6 overflow-hidden [mask-image:linear-gradient(to_right,transparent,#000_12%,#000_88%,transparent)]">
           <ul className="flex w-max animate-marquee items-center gap-14 pr-14 hover:[animation-play-state:paused]">

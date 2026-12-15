@@ -4,7 +4,7 @@ import { ArrowRight, Sparkles } from 'lucide-react'
 import { Aurora } from '@/components/Aurora'
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
-import { DashboardMock } from '@/components/DashboardMock'
+import { VideoPlayer } from '@/components/VideoPlayer'
 import { hero } from '@/content'
 
 const ease = [0.22, 1, 0.36, 1] as const
@@ -20,7 +20,7 @@ export function Hero() {
       <Container className="relative">
         <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
           <motion.a
-            href="#"
+            href="#features"
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, ease }}
@@ -77,19 +77,20 @@ export function Hero() {
           </motion.p>
         </div>
 
+        {/* The Mini-VSL sits right under the headline so social traffic sees it
+            before anything else. It only loads when the visitor presses play. */}
         <motion.div
           initial={{ opacity: 0, y: 40, rotateX: 12 }}
           animate={{ opacity: 1, y: 0, rotateX: 0 }}
           transition={{ duration: 1.1, delay: 0.35, ease }}
           style={{ transformPerspective: 1400 }}
-          className="relative mx-auto mt-16 max-w-[1040px] sm:mt-20"
+          className="relative mx-auto mt-14 max-w-[820px] sm:mt-16"
         >
           <div
             aria-hidden
             className="absolute -inset-x-10 -top-10 bottom-0 -z-10 rounded-[40px] bg-[radial-gradient(60%_50%_at_50%_0%,rgb(255_122_69/0.22),transparent)] blur-2xl"
           />
-          <DashboardMock />
-          <div aria-hidden className="pointer-events-none absolute inset-x-0 -bottom-px h-40 bg-gradient-to-t from-bg to-transparent" />
+          <VideoPlayer />
         </motion.div>
       </Container>
     </section>

@@ -50,14 +50,8 @@ export function Nav() {
           ))}
         </ul>
         <div className="hidden items-center gap-2 md:flex">
-          <Button variant="ghost" href={nav.book.href} className="h-9 px-3 text-[14px]">
+          <Button href={nav.book.href} className="h-9 rounded-[12px] px-4 text-[14px]">
             {nav.book.label}
-          </Button>
-          <Button variant="ghost" href={nav.signIn.href} className="h-9 px-3 text-[14px]">
-            {nav.signIn.label}
-          </Button>
-          <Button href={nav.cta.href} className="h-9 rounded-[12px] px-4 text-[14px]">
-            {nav.cta.label}
           </Button>
         </div>
         <button
@@ -94,18 +88,10 @@ export function Nav() {
                 </li>
               ))}
             </ul>
-            <div className="mt-2 flex flex-col gap-2 border-t border-line pt-3">
-              <Button variant="ghost" href={nav.book.href} onClick={() => setOpen(false)} className="justify-start">
+            <div className="mt-2 border-t border-line pt-3">
+              <Button href={nav.book.href} onClick={() => setOpen(false)} className="w-full">
                 {nav.book.label}
               </Button>
-              <div className="grid grid-cols-2 gap-2">
-                <Button variant="secondary" href={nav.signIn.href} onClick={() => setOpen(false)}>
-                  {nav.signIn.label}
-                </Button>
-                <Button href={nav.cta.href} onClick={() => setOpen(false)}>
-                  {nav.cta.label}
-                </Button>
-              </div>
             </div>
           </motion.div>
         )}
